@@ -1,13 +1,22 @@
 import React from 'react'
 
-const cart = () => {
+export default function Cart() {
   return (
-    <div>
-        <h1>Your Cart</h1>
-        <p>Your cart is empty</p>
-        <button>Browse products</button>
-    </div>
+    <div>cart</div>
   )
 }
 
-export default cart
+
+// import React from 'react'
+
+// const Cart = () => {
+//   return (
+//     <div>
+//         <h1>Your Cart</h1>
+//         <p>Your cart is empty</p>
+//         <button>Browse products</button>
+//     </div>
+//   )
+// }
+
+// export default Cart();
